@@ -2,7 +2,7 @@
 func<int> main() {
     let a<int> = 10;
     let b<int> = 20;
-    let str<string> = "hello world;
+    let str<string> = "hello world";
     for(a=10;a < 20; a++) {
         printf(a);
     }

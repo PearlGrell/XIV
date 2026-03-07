@@ -1,11 +1,10 @@
-#include "iostream"
-#include "fstream"
-#include "sstream"
+#include <iostream>
+#include <fstream>
+#include <sstream>
+#include <string>
+#include <vector>
 
-#include "string"
-#include "vector"
-
-#include "lexer.hpp"
+#include "lexer/lexer.hpp"
 
 using namespace std;
 
